@@ -1,0 +1,39 @@
+# Centra AI Git Ignore
+
+# Binaries
+api/bin/
+api/53AIHub
+api/data/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Node dependencies
+node_modules/
+dist/
+out/
+.next/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+
+# Static assets that are built
+api/static/console/*
+api/static/front/*
+!api/static/console/.gitkeep
+!api/static/front/.gitkeep
